@@ -365,3 +365,170 @@ dialog[open] {
     padding-left: 0.68em;
   }
 }
+
+/* Keep navigation reachable on compact phones and landscape screens. */
+.fashion {
+  min-height: 540px;
+}
+.fashion footer {
+  gap: 0;
+}
+.fashion button.motion {
+  min-width: 28px;
+  min-height: 32px;
+  justify-content: center;
+}
+.fashion header button,
+.close,
+.spin,
+.filmLink {
+  min-height: 32px;
+}
+.orders a {
+  min-height: 28px;
+}
+.fashion .shoplink {
+  white-space: nowrap;
+}
+dialog label {
+  flex-wrap: wrap;
+}
+@media (max-width: 760px) {
+  .fashion footer {
+    bottom: max(6%, 33px);
+  }
+  .fashion article {
+    bottom: max(16%, 90px);
+  }
+  .fashion .motion {
+    position: static;
+    transform: none;
+  }
+  .fashion h1 {
+    font-size: min(12vw, 6.7svh);
+    line-height: 1.04;
+  }
+  .fashion .filmLink {
+    margin-top: 5px;
+  }
+}
+@media (max-width: 360px) {
+  footer div {
+    gap: 5px;
+  }
+  footer img {
+    width: 27px;
+    height: 39px;
+  }
+  footer .circle {
+    padding: 8px;
+  }
+  .logo {
+    font-size: 21px;
+  }
+  section {
+    padding-inline: 18px;
+  }
+  .fashion .orders {
+    margin-top: 7px;
+  }
+}
+@media (min-width: 761px) and (max-width: 980px) {
+  .fashion .motion {
+    left: 36%;
+  }
+  .fashion .motion span {
+    display: none;
+  }
+  .fashion .shoplink {
+    bottom: 1.2%;
+  }
+  .grid .orders {
+    gap: 8px;
+  }
+}
+@media (max-height: 600px) and (min-width: 480px) {
+  .fashion {
+    min-height: 320px;
+  }
+  .fashion header {
+    height: 16svh;
+    max-height: 66px;
+  }
+  .fashion .logo {
+    font-size: 22px;
+  }
+  .fashion .logo small {
+    font-size: 6px;
+    margin-top: 3px;
+  }
+  .fashion .campaign {
+    left: 71%;
+    height: 100%;
+    width: min(84svh, 60vw);
+    mask-image: linear-gradient(90deg, transparent, black 22% 78%, transparent);
+  }
+  .fashion:after {
+    background: linear-gradient(#15030a85, transparent 25% 65%, #15030ad9);
+  }
+  .fashion article {
+    top: 49%;
+    bottom: auto;
+    transform: translateY(-50%);
+    left: 5%;
+  }
+  .fashion h1 {
+    font-size: min(6.7vw, 10svh);
+    line-height: 1.08;
+    margin: 10px 0 14px;
+  }
+  .fashion h1 br {
+    display: none;
+  }
+  .fashion h1 em,
+  .fashion[data-look="0"] h1 em {
+    padding-left: 0.18em;
+  }
+  .fashion .cta {
+    padding: 9px 16px;
+  }
+  .fashion .orders {
+    margin-top: 8px;
+  }
+  .fashion .filmLink {
+    margin-top: 0;
+  }
+  .fashion footer {
+    bottom: 4%;
+  }
+  .fashion footer img {
+    width: 28px;
+    height: 38px;
+  }
+  .fashion .circle {
+    padding: 8px;
+  }
+  .fashion footer div {
+    gap: 7px;
+  }
+  .fashion .motion {
+    position: absolute;
+    left: 33%;
+    transform: translateX(-50%);
+  }
+  .fashion .motion span {
+    display: none;
+  }
+  .fashion .shoplink {
+    bottom: calc(4% + 11px);
+  }
+}
+@media (max-height: 600px) and (min-width: 480px) and (max-width: 650px) {
+  .fashion .motion {
+    left: 36%;
+  }
+  .fashion .shoplink {
+    left: 54%;
+    font-size: 11px;
+  }
+}
