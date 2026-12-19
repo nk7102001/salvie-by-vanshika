@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build --base=./",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "pages": "vite build --base=./ --outDir docs"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.1",
