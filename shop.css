@@ -1,0 +1,367 @@
+html {
+  scroll-behavior: smooth;
+}
+main {
+  transition: background 0.8s;
+}
+
+article {
+  left: 6%;
+  transform: translateY(-43%);
+}
+h1 {
+  font-size: min(8.4vw, 13vh);
+  margin: 22px 0 32px;
+}
+.orders {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.orders a {
+  font-size: 12px;
+  border-bottom: 1px solid;
+  padding-bottom: 4px;
+  gap: 4px;
+}
+.shoplink {
+  position: absolute;
+  bottom: 3%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+}
+.motion {
+  left: 32%;
+}
+#shop,
+.faq {
+  padding: 88px 7%;
+  background: #fcf4e9;
+  color: #471320;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3vw;
+  margin-top: 44px;
+}
+.card {
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+.card img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  object-position: 50% 25%;
+  display: block;
+}
+.card span,
+.end {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.card span {
+  font: clamp(23px, 2.6vw, 46px) "Cormorant Garamond";
+  margin-top: 18px;
+}
+.spin {
+  font-size: 12px;
+}
+.grid p {
+  margin: 6px 0 14px;
+  opacity: 0.75;
+}
+#shop em,
+.studio em {
+  padding: 0;
+}
+#shop button:hover,
+#shop a:hover,
+.faq a:hover,
+dialog a:hover,
+dialog button:hover {
+  color: #9a633a;
+}
+.studio {
+  display: flex;
+  align-items: center;
+  background: #420d19;
+}
+.studio img {
+  width: 48%;
+  height: 480px;
+  object-fit: cover;
+}
+.studio div {
+  padding: 7%;
+  max-width: 680px;
+}
+.studio p,
+.faq p {
+  line-height: 1.8;
+}
+.studio a {
+  margin-top: 26px;
+}
+details {
+  border-top: 1px solid #47132044;
+  padding: 22px 0;
+}
+summary {
+  cursor: pointer;
+  font-size: 17px;
+}
+.end {
+  margin-top: 54px;
+}
+dialog label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+select {
+  padding: 9px;
+  background: transparent;
+  color: inherit;
+}
+@media (max-width: 760px) {
+  main {
+    min-height: 670px;
+  }
+
+  article {
+    bottom: 15%;
+    transform: none;
+    left: 6%;
+  }
+  h1 {
+    font-size: min(13vw, 6.7vh);
+    margin: 13px 0 16px;
+  }
+  h1 br {
+    display: none;
+  }
+  em {
+    padding-left: 0.16em;
+  }
+  article .orders {
+    margin-top: 13px;
+  }
+  .orders a {
+    font-size: 12px;
+  }
+  main:after {
+    background: linear-gradient(#17060ba1, transparent 24% 41%, #1d030a 73%);
+  }
+  footer {
+    bottom: 6%;
+  }
+  .motion {
+    left: 54%;
+  }
+  .shoplink {
+    bottom: 1.5%;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 54px;
+  }
+  .card span {
+    font-size: 32px;
+  }
+  #shop,
+  .faq {
+    padding: 58px 6%;
+  }
+  .studio {
+    display: block;
+  }
+  .studio img {
+    width: 100%;
+    height: 300px;
+  }
+  .studio div {
+    padding: 48px 6%;
+  }
+  h2 {
+    font-size: 38px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+main {
+  user-select: none;
+}
+#shop em {
+  color: #8e5238;
+}
+@media (max-width: 760px) {
+}
+.campaign {
+  position: absolute;
+  inset: 0 auto 0 68%;
+  width: min(77vh, 62vw);
+  z-index: -2;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%);
+  mask-image: linear-gradient(90deg, transparent, #000 23% 77%, transparent);
+  transition: opacity 0.8s ease;
+}
+.campaign.current {
+  opacity: 1;
+  z-index: -2;
+}
+.campaign img,
+.campaign video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 12%;
+  inset: 0;
+}
+.filmLink {
+  margin-top: 22px;
+  font-size: 12px;
+  color: #ffe6c4;
+}
+.fashion article {
+  transform: translateY(-46%);
+}
+.fashion .motion {
+  left: 33%;
+}
+@media (max-width: 760px) {
+  .campaign {
+    width: 112vw;
+    left: 58%;
+    height: 84%;
+    mask-image: linear-gradient(90deg, transparent, black 23%);
+  }
+  .campaign img,
+  .campaign video {
+    object-position: center top;
+  }
+  .fashion:after {
+    background: linear-gradient(
+      #17060ba1,
+      transparent 22% 36%,
+      #22040a77 52%,
+      #180208 84%
+    );
+  }
+  .fashion article {
+    transform: none;
+    bottom: 16%;
+  }
+  .fashion .motion {
+    left: 54%;
+  }
+  .filmLink {
+    margin-top: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .campaign {
+    transition: none;
+  }
+}
+.fashion .drape {
+  z-index: -1;
+  pointer-events: none;
+}
+.fashion:after {
+  z-index: -1;
+}
+.campaign {
+  translate: 3% 0;
+  transition:
+    opacity 0.72s ease,
+    translate 1s cubic-bezier(0.22, 0.8, 0.2, 1);
+}
+.campaign.current {
+  translate: 0 0;
+}
+.fashion header {
+  border: 0;
+}
+.fashion article {
+  left: 7%;
+}
+.fashion h1 {
+  margin: 28px 0 34px;
+}
+.fashion .cta {
+  transition:
+    transform 0.3s,
+    background 0.3s;
+}
+.cta:hover {
+  transform: translateY(-3px);
+}
+.card {
+  overflow: hidden;
+}
+.card img {
+  transition: transform 0.8s cubic-bezier(0.2, 0.65, 0.2, 1);
+  clip-path: inset(0);
+}
+.card:hover img {
+  transform: scale(1.025);
+}
+.circle,
+.orders a {
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+.circle:hover {
+  background: #fff2df;
+  color: #38151a;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+dialog[open] {
+  animation: reveal 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+@keyframes reveal {
+  from {
+    transform: translateX(100%);
+  }
+}
+@media (max-width: 760px) {
+  .fashion h1 {
+    margin: 14px 0 18px;
+  }
+  .fashion .drape {
+    opacity: 0.76;
+  }
+  .fashion .motion {
+    left: 54%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::after {
+    transition: none !important;
+  }
+}
+@media (min-width: 761px) {
+  .fashion h1 {
+    line-height: 0.95;
+  }
+  .fashion[data-look="0"] h1 em {
+    padding-left: 0.68em;
+  }
+}

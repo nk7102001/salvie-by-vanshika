@@ -1,0 +1,301 @@
+* {
+  box-sizing: border-box;
+}
+body,
+button,
+a {
+  font:
+    500 14px Manrope,
+    sans-serif;
+  color: #fff4e5;
+}
+button,
+a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+}
+button:hover,
+a:hover {
+  color: #ecc089;
+}
+svg {
+  stroke-width: 1.4;
+}
+main {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  height: 100svh;
+  min-height: 550px;
+  background: radial-gradient(ellipse at 50% 50%, var(--tone), #15030a);
+  touch-action: pan-y;
+}
+canvas,
+main:after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: -3;
+}
+
+main:after {
+  content: "";
+  z-index: -1;
+  background:
+    linear-gradient(#10010799, transparent 18% 72%, #120108c9),
+    linear-gradient(90deg, #16030a6e, transparent 60%);
+}
+header,
+footer,
+nav,
+footer div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+}
+header,
+footer {
+  position: absolute;
+  left: 5%;
+  right: 5%;
+}
+header {
+  top: 0;
+  height: 100px;
+  border-bottom: 1px solid #ffecd833;
+}
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font: 34px/0.95 "Cormorant Garamond";
+  letter-spacing: 0.13em;
+  text-align: center;
+}
+small {
+  display: block;
+  font: 500 10px Manrope;
+  letter-spacing: 0.24em;
+}
+.logo small {
+  font-size: 8px;
+  margin-top: 7px;
+  letter-spacing: 0.37em;
+}
+article {
+  position: absolute;
+  top: 50%;
+  left: 9%;
+  transform: translateY(-47%);
+  animation: rise 0.8s both;
+}
+article small,
+em {
+  color: #f5d6aa;
+}
+h1,
+h2 {
+  font: 400 min(10vw, 16vh)/0.8 "Cormorant Garamond";
+  letter-spacing: -0.055em;
+  margin: 34px 0 46px;
+}
+em {
+  padding-left: 0.35em;
+}
+.cta {
+  background: #f9ead6;
+  color: #371420;
+  border-radius: 50px;
+  padding: 17px 25px;
+  gap: 34px;
+  width: fit-content;
+  font-size: 13px;
+}
+.cta:hover {
+  background: white;
+  color: #38121a;
+}
+footer {
+  bottom: 5%;
+}
+footer div {
+  gap: 13px;
+}
+footer span {
+  opacity: 0.72;
+  font-size: 12px;
+}
+.circle {
+  border: 1px solid #ffffff66;
+  border-radius: 50%;
+  padding: 12px;
+}
+.circle svg {
+  width: 19px;
+  height: 19px;
+}
+footer img {
+  width: 45px;
+  height: 62px;
+  object-fit: cover;
+  object-position: center 26%;
+  opacity: 0.65;
+}
+footer [aria-pressed="true"] img {
+  outline: 1px solid #ffe2b3;
+  outline-offset: 4px;
+  opacity: 1;
+}
+.motion {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+dialog {
+  background: #fff7ed;
+  color: #41131f;
+  border: 0;
+  padding: 0;
+  width: min(450px, 100vw);
+  max-width: 100%;
+  max-height: 100dvh;
+  height: 100dvh;
+  margin: 0 0 0 auto;
+}
+dialog::backdrop {
+  background: #10050999;
+  backdrop-filter: blur(7px);
+}
+section {
+  padding: 50px 30px;
+  min-height: 100%;
+}
+.close {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+}
+h2 {
+  font-size: 49px;
+  line-height: 1;
+  margin: 25px 0;
+}
+p {
+  line-height: 1.7;
+}
+.row {
+  width: 100%;
+  padding: 12px 0;
+  border-top: 1px solid #49122340;
+  font: 26px "Cormorant Garamond";
+}
+.row svg {
+  margin-left: auto;
+}
+.row img {
+  width: 70px;
+  height: 95px;
+  object-fit: cover;
+}
+.detail {
+  width: 100%;
+  height: 38vh;
+  object-fit: contain;
+  background: #f3e7db;
+}
+dialog .cta {
+  background: #471020;
+  color: white;
+}
+.more {
+  margin: 25px 0;
+  text-decoration: underline;
+}
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateX(-44%) scale(1.08);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 20px;
+  }
+}
+@media (max-width: 760px) {
+  header {
+    height: 75px;
+  }
+  .logo {
+    font-size: 25px;
+  }
+  .logo small {
+    font-size: 6px;
+  }
+  .order {
+    display: none;
+  }
+  header button {
+    font-size: 11px;
+    gap: 5px;
+  }
+  main:after {
+    background: linear-gradient(
+      #13010ac4,
+      transparent 21% 39%,
+      #1c030b80 57%,
+      #180208 92%
+    );
+  }
+  article {
+    top: auto;
+    bottom: 17%;
+    transform: none;
+    left: 6%;
+  }
+  h1 {
+    font-size: min(19vw, 10vh);
+    margin: 16px 0 25px;
+  }
+  small {
+    font-size: 8px;
+  }
+  .cta {
+    padding: 13px 19px;
+  }
+  footer {
+    bottom: 4%;
+  }
+  footer div {
+    gap: 8px;
+  }
+  footer img {
+    width: 31px;
+    height: 45px;
+  }
+  .circle {
+    padding: 9px;
+  }
+  .motion span {
+    display: none;
+  }
+  .motion {
+    left: 54%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+  }
+}
